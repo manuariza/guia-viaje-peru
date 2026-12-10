@@ -2,14 +2,14 @@
 # Use the reviewed stable Node build for installs/builds, including Vercel.
 # This does not change Vercel's separately managed function runtime.
 set -euo pipefail
-version=24.22.1
+version=24.24.0
 if [[ "$(node --version 2>/dev/null || true)" == "v$version" ]]; then
   exec "$@"
 fi
 case "$(uname -s)-$(uname -m)" in
-  Linux-x86_64) platform=linux-x64; checksum=eb6728e77c576a35162c122c45ccadf224d89ff00abc8dae46cc2897c6002d7c ;;
-  Darwin-arm64) platform=darwin-arm64; checksum=89c682593d76cd44233fa53b1563264e7de9cbb189cad169135c5b4fadfbc0a7 ;;
-  *) echo 'Install Node 24.22.1 for this platform before continuing.' >&2; exit 1 ;;
+  Linux-x86_64) platform=linux-x64; checksum=dde10a3a9dc4b3a942ecd0aef322dd9ed3ad869eebe7988cfba8101efd6ea937 ;;
+  Darwin-arm64) platform=darwin-arm64; checksum=a729e07b7a04780eaf657544ab0a6d6c25a64a06f835cbc4caf50d9fe4126e14 ;;
+  *) echo 'Install Node 24.24.0 for this platform before continuing.' >&2; exit 1 ;;
 esac
 root="$(cd "$(dirname "$0")/.." && pwd)"
 tool="$root/.security-tools/node-v$version-$platform"

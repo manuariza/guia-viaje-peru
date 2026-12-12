@@ -28,11 +28,11 @@
     "@vitejs/plugin-react": "6.0.2",
     "tailwindcss": "4.3.0",
     "typescript": "6.0.3",
-    "vite": "8.3.5"
+    "vite": "8.3.7"
   },
   "overrides": {
     "source-map-js": "1.2.2",
-    "rolldown": "1.2.14",
+    "rolldown": "1.2.18",
     "enhanced-resolve": "5.22.1",
     "@jridgewell/sourcemap-codec": "1.5.5"
   },
